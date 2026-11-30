@@ -33,6 +33,7 @@ Core, Nova, Swift, and Studio use the existing production chat endpoint. Studio 
 - Text/code attachments are read locally in the browser and sent as part of the selected prompt; images are compressed client-side and posted to NOXEN's existing vision path.
 
 ## Hosting
-
+---
+SMILING CAT LAB
 Standalone Vite + React project deployed as `noxen-console-lab`.
 Only the explicit routes in `vercel.json` are proxied to `https://noxenlabs.vercel.app`.
